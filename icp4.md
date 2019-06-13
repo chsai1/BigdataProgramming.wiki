@@ -39,6 +39,10 @@ The outputs for the commands for the dataset - olympics.csv are as follows
 
 Here, the file petrol.txt file is split into two tables and a left join operation is performed with a where clause.
 
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp4/Documentation/bonus.png?raw=true)
+
+
+
 
 
 
