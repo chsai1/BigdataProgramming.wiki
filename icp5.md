@@ -40,6 +40,9 @@ Basic importing and exporting of tables from mysql to HDFS and vice-versa are do
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp5/documentation/part%203/statistics.JPG?raw=true)
 
+* Wordcount
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp5/documentation/part%203/35.JPG?raw=true)
 
 ### References:
 
