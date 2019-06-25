@@ -1,3 +1,31 @@
+
+### BIGDATA PROGRAMMING
+
+### LAB ASSIGNMENT – 1
+
+### TEAM – 9
+
+**TEAM MEMBER - 1:**
+
+          Name – Sai Divya Chennupati
+
+          Class id – 3
+
+          Github link: https://github.com/saidivyachennupati/BigdataProgramming/tree/master/Hadoop/Lab/documentation
+
+**TEAM MEMBER - 2:**
+
+          Name – Navya Gonuguntla
+
+          Class id – 8
+
+          Github link: https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/tree/master/LAB-1
+
+
+
+
+## PROBLEM 1
+
 ### Objective
 
 Implementation of Map Reduce algorithm for finding Facebook common Friend’s problem and run the Map Reduce job on Apache Hadoop. Show your implementation through map-reduce diagram.
