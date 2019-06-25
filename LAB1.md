@@ -11,7 +11,6 @@
 
           Class id – 3
 
-          Github link: https://github.com/saidivyachennupati/BigdataProgramming/tree/master/Hadoop/Lab/documentation
 
 **TEAM MEMBER - 2:**
 
@@ -19,7 +18,6 @@
 
           Class id – 8
 
-          Github link: https://github.com/navyagonug/CS5590-BIG-DATA-PROGRAMMING-USING-HADOOP-AND-SPARK/tree/master/LAB-1
 
 
 
