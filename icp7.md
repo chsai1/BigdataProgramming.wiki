@@ -44,6 +44,25 @@ The following snippet shows the table with added entries to the given table in t
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp7/documentation/depno%20greater%20than20.JPG?raw=true)
 
+### BONUS
+
+In this problem, I have considered books dataset. The table for this is as follows
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp7/documentation/bonus/books%20dataset.JPG?raw=true)
+
+The following snippet shows the author name and bookid that belongs to category named 'mystery'
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp7/documentation/bonus/authour%20bookid.JPG?raw=true)
+
+The following snippet shows the books with number of pages = 500
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp7/documentation/bonus/author,bookid%20where%20numpages=500.JPG?raw=true)
+
+The following snippet shows the maximum number of pages among all the existing pages.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/ICP/hadoopicp7/documentation/bonus/max%20number%20of%20pages.JPG?raw=true)
+
+
 
 ### References
 
