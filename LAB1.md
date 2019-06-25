@@ -245,7 +245,7 @@ We are a team of two. We divided the work equally but both of us have sound know
 
 The map reduce implementation of the average response time problem is as follows:
 
-![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/2/mapreduce%20diagram.JPG?raw=true)
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/2/mapreduce.JPG?raw=true)
 
 References
 
