@@ -317,6 +317,99 @@ TIME TAKEN: 0.506 SECONDS
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-1.PNG?raw=true)
 
+**SOLR**
+
+STEP1: Initially, A core is generated and a name is given to it, Followed by the core creation, The schema.xml file is tweaked a little bit and is edited as per the requirements of the fields present in the table. A collection is again created after editing the schema.xml file. The following screenshot depicts the list of commands used for core and collection creation as well as for editing the schema.xml file.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-1.PNG?raw=true)
+
+STEP2: Open the Solr UI and paste the superheros data into the documents space. Since a CSV file is used, Switch the selection from JSON which default to CSV file is. Once the data is successful, A message is displayed on the right-hand side.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-3.PNG?raw=true)
+
+**QUERIES**
+
+QUERY1: This is a query to perform proximity search. Two phrases, “Atom” and “Girl” are considered with a value of 1.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q1.PNG?raw=true)
+
+QUERY2: Query to retrieve all the rows of superheros set whose weight is light (Ranging in between 0 to 70)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q2.PNG?raw=true)
+
+QUERY3: A query to list all the rows with word “Marvel”
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-3.PNG?raw=true)
+
+QUERY4: This is a query in which a Caret symbol is used followed by the boosting factor. The higher the boosting number, The more relevant the retrieved rows are. Here value is 1 is given. The term here is “Red”
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q4.PNG?raw=true)
+
+QUERY5: Display all the heights ranging from exclusive of -10 and inclusive of positive 200.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q5.PNG?raw=true)
+
+**COMPLEX QUERIES**
+
+QUERY6: This query retrieves the data whose publisher is Marvel Comics and female superheros rows.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q6.PNG?raw=true)
+
+QUERY7: Filter is used to identify the humans with good alignment.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q7.PNG?raw=true)
+
+
+QUERY8: List the rows where the weight is in between -200 and 200 and whose publisher is not “Marvel Comics”
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q8.PNG?raw=true)
+
+QUERY9: List all the rows with eyecolor blue or brown and whose publisher is Marvel Comics.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q9.PNG?raw=true)
+
+QUERY10: Query retrieves rows with skin color blue and “Marvel Comics” Publisher. It excludes all those rows with empty skin_color fields. (-- indicates that).
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-Q10.PNG?raw=true)
+
+### Configurations:
+
+For the purpose of loading the data into Solr UI, Changes to Schema.xml file was needed to be done. The following screenshot depicts the changes that have been made to the file. All the fields such as skin color, Race, Publisher etc. are included into it. Also, Duplicate fields such as id is removed.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Hadoop/Lab/documentation/3/SOLR-2.PNG?raw=true)
+
+### Evaluation and discussion
+
+Efficient queries which consumes minimal time are written and successfully executed in both Solr and Hive. These queries when executed retrieves useful information.
+
+### Contribution
+
+For Hive and Solr Queries. Both of us wrote and executed five queries each. As a result, both of us have an experience of working together on both Hive and Solr. Each query was initially discussed among them and then we proceeded with implementation. For making a lab assignment report, Navya worked on Hive and the other teammate Divya worked on Solr. 
+•	Map-Reduce diagrams were drawn online by Divya. 
+•	The step by step process is illustrated by Navya. 
+
+### Conclusion
+
+Execution is done as per the given requirements and conditions. 
+
+### References
+
+1.	https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html
+
+2.	https://www.edureka.co/blog/hive-commands-with-examples
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
