@@ -10,6 +10,10 @@
 
          To proceed with this icp, tools used are Intellij IDE(Scala).
 
+## CONFIGURATIONS:
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP1/documentation/build%20file.JPG?raw=true)
+
 ## Question 1 approach:
 
 In this problem, the two transformations used are flatmap and map and the two actions used are foreach and take. Here, the operations performed are wordcount. 
@@ -68,6 +72,7 @@ The following snippet shows the code file for the character count. From the snip
 The following snippet shows the output file for the character count.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP1/documentation/bonus%20output.JPG?raw=true)
+
 
 
 
