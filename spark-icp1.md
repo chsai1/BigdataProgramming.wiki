@@ -73,6 +73,13 @@ The following snippet shows the output file for the character count.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP1/documentation/bonus%20output.JPG?raw=true)
 
+## REFERENCES:
+
+1. https://spark.apache.org/examples.html
+
+2. http://codingjunkie.net/spark-secondary-sort/
+
+3. http://timepasstechies.com/spark-secondary-sorting-example-using-rdd-dataframe/
 
 
 
