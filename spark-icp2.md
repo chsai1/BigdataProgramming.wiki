@@ -10,6 +10,48 @@
 
 ## CONFIGURATIONS:
 
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/build%20file.JPG?raw=true)
+
+
 ## Question 1 approach:
 
-     Merge sort operation is performed using mapreduce algorithm. Firstly, the given input array is divided into two sub-arrays and merged after sorting is performed. 
+*  Merge sort operation is performed using mapreduce algorithm. Firstly, the given input array is divided into two sub-arrays and merged after sorting is performed. 
+
+
+The following snippet shows the code for merge sort.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/merge%20code%201.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/merge%20code%202.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/merge%20code%203.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/merge%20code%204.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/merge%20code%205.JPG?raw=true)
+
+The following snippet shows the output of merge sort
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/merge%20output.JPG?raw=true)
+
+
+## Question 2 approach:
+
+* BFS is nothing but 
+
+The following snippet shows the code for BFS
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/bfs%20code%201.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/bfs%20code%202.JPG?raw=true)
+
+The following snippet shows the output for BFS
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP2/documentation/bfs%20output.JPG?raw=true)
+
+
+
+
+
+
+
