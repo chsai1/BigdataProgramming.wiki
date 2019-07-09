@@ -39,6 +39,16 @@ The following snippet shows the configurations defined for this icp.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/CODE%20save%20file.JPG?raw=true)
 
+3. The following snippet shows the code for finding the duplicate.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/CODE%20duplicate.JPG?raw=true)
+
+The following snippet shows the output of the duplicate operation
+
+As there are no duplicates, there will be an empty list.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/duplicate%20output.JPG?raw=true)
+
 4. The following snippet shows the union operation on the dataset along with ordering of output by CountryName alphabetically.
 
 Here, the column number of '13' is chosen which has either YES or NO. Initially, the entire table is selected and the condition 'C13 is YES' and 'C13 is NO' are checked which is then ordered by the countryname, whose column number is '3'.
