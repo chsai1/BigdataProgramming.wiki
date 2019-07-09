@@ -2,21 +2,21 @@
 
 PART-1.  To perform following executions on given dataset
 
-       1.  Import the dataset and create data frames directly on import. 
+    1.  Import the dataset and create data frames directly on import. 
 
-       2.  Save data to file.
+    2.  Save data to file.
 
-       3.  Check for Duplicate records in the dataset.
+    3.  Check for Duplicate records in the dataset.
 
-       4.  Apply Union operation on the dataset and order the output by CountryName alphabetically. 
+    4.  Apply Union operation on the dataset and order the output by CountryName alphabetically. 
 
-       5.  Use Groupby Query based on treatment.
+    5.  Use Groupby Query based on treatment.
 
 PART-2.  To perform following additional tasks on the dataset
 
-       1.  Apply the basic queries related to Joins and aggregate functions (at least 2)
+    1.  Apply the basic queries related to Joins and aggregate functions (at least 2)
 
-       2.  Write a query to fetch 13th Row in the dataset. 
+    2.  Write a query to fetch 13th Row in the dataset. 
 
 ## TOOLS USED:
 
@@ -91,6 +91,7 @@ The following snippet shows the corresponding output of JOIN OPERATION.
        The following snippet shows the corresponding output of AGGREGATION FUNCTION - 'SUM'.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/aggregation%20sum%20output.JPG?raw=true)
+
 
 2)  To perform a query to fetch 13th Row in the dataset, 'take' is used which acts like the limit.
 
