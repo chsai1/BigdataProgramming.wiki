@@ -1,22 +1,22 @@
 ## PROBLEM STATEMENT:
 
-1.  To perform following executions on given dataset
+PART-1.  To perform following executions on given dataset
 
-     1.  Import the dataset and create data frames directly on import. 
+              1.  Import the dataset and create data frames directly on import. 
 
-     2.  Save data to file.
+              2.  Save data to file.
 
-     3.  Check for Duplicate records in the dataset.
+              3.  Check for Duplicate records in the dataset.
 
-     4.  Apply Union operation on the dataset and order the output by CountryName alphabetically. 
+              4.  Apply Union operation on the dataset and order the output by CountryName alphabetically. 
 
-     5.  Use Groupby Query based on treatment.
+              5.  Use Groupby Query based on treatment.
 
-2.  To perform following additional tasks on the dataset
+PART-2.  To perform following additional tasks on the dataset
 
-     1.  Apply the basic queries related to Joins and aggregate functions (at least 2)
+              1.  Apply the basic queries related to Joins and aggregate functions (at least 2)
 
-     2.  Write a query to fetch 13th Row in the dataset. 
+              2.  Write a query to fetch 13th Row in the dataset. 
 
 ## TOOLS USED:
 
@@ -29,7 +29,7 @@ The following snippet shows the configurations defined for this icp.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/build%20file.JPG?raw=true)
 
-## Question 1 approach:
+## PART 1 approach:
 
 1. To import the given dataset and create the data frames. This can be seen in the following snippet.
 
@@ -58,6 +58,64 @@ Here, the treatment column is considered as 'C7'. Initially the column C7 is sel
 The following snippet shows the corresponding output of GROUPBY OPERATION.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/groupby%20output.JPG?raw=true)
+
+
+## PART-2 approach
+
+1a) To perform join operation on the given dataset. 
+
+      Here, in order to perform join operation, we need two sets of data. So, the same data is loaded twice. S1 and S2 are two sets of data. 
+
+      Join operation is performed based on the common column data. So for this, the column C3 from S1 and C4 from s2 are selected and the join operation is performed based on the condition ' s1.C3 = s2.C3'.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/CODE%20join.JPG?raw=true)
+
+The following snippet shows the corresponding output of JOIN OPERATION.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/join%20output1.JPG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/join%20output2.JPG?raw=true)
+
+1b)  To perform aggregation functions on the given dataset. 
+
+       Aggregation functions are nothing but SUM, COUNT, MIN, MAX,AVG. Here, I have done SUM and COUNT functions on the fiven dataset.  
+
+       The following snippet shows the code for the aggregation functions on column C1 i.e age.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/CODE%20aggregation%20sum%20and%20count.JPG?raw=true)
+
+       The following snippet shows the corresponding output of AGGREGATION FUNCTION - 'COUNT'.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/aggregation%20count%20output.JPG?raw=true)
+
+       The following snippet shows the corresponding output of AGGREGATION FUNCTION - 'SUM'.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/aggregation%20sum%20output.JPG?raw=true)
+
+2)  To perform a query to fetch 13th Row in the dataset, 'take' is used which acts like the limit.
+
+        The following snippet shows the code for this.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/CODE%2013th%20row%20of%20dataset.JPG?raw=true)
+
+
+        The following snippet shows the output of the 13th row
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP3/documentation/13th%20row%20of%20dataset.JPG?raw=true) 
+
+
+## REFERENCES
+
+* http://allaboutscala.com/big-data/spark/
+
+* https://stackoverflow.com/questions/43232363/get-min-and-max-from-a-specific-column-scala-spark-dataframe
+
+* https://www.dofactory.com/sql/select-count-sum-avg
+
+
+
+
+
+
 
 
 
