@@ -26,13 +26,13 @@
 
 To proceed with this icp, tools used are IntelliJ(Scala).
 
-QUESTION 1 approach:
+## QUESTION 1 approach:
 
 The following snippet shows the importing of dataset and creating the dataframes and generating graphs out of it.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP5/documentation/Import%20the%20dataset%20as%20a%20csv%20file%20and%20create%20data%20frames%20directly%20on%20import%20create%20graph.JPG?raw=true)
 
-QUESTION 2,3,4,6 approach:
+## QUESTION 2, 3, 4, 6 approach:
 
 The following snippet shows the concatenate operation (concatenation of two columns named - lat,lan from the dataframe named 'Stations').
 
@@ -46,7 +46,7 @@ The following snippet shows the output of concatenate operation
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP5/documentation/OUT%20concatenation.JPG?raw=true)
 
-QUESTION 5 approach:
+## QUESTION 5 approach:
 
 The following snippet shows the output dataframe created.
 
@@ -58,7 +58,7 @@ The following snippet shows the output dataframes.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP5/documentation/OUT%20datframe%202.JPG?raw=true)
 
-QUESTION 7,8,9,10 approach:
+## QUESTION 7,8,9,10 approach:
 
 The following snippet shows the piece of code for 
 
@@ -91,7 +91,7 @@ The output for vertex outdegree is as follows
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP5/documentation/OUT%20outdegree.JPG?raw=true)
 
-QUESTION 11 approach:
+## QUESTION 11 approach:
 
 The following snippet shows the motif findings (this is nothing but finding the sub-graphs which can be traversed in either ways.). Here, the pattern considered is 'a to b' and 'b to a'.
 
