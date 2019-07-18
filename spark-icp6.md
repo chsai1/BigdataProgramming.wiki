@@ -80,6 +80,21 @@ The following snippet shows the ouput of the saved files.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP6/documentation/output%205a%20save%20output%20to%20file.JPG?raw=true)
 
+## BONUS:
+
+* To apply BFS algorithm on the graph.
+
+It is a searching mechanism between all the nodes in the graph. It consists of roots and neighbors. The main point is to search a particular element among the entire graph.
+
+The following snippet shows the code for the BFS
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP6/documentation/Bonus%20BFS.JPG?raw=true)
+
+The following snippet shows the output of BFS.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP6/documentation/output%20BFS.JPG?raw=true)
+  
+
 ## REFERENCES:
 
 * https://databricks.com/blog/2016/03/03/introducing-graphframes.html
