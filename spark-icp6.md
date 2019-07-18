@@ -42,7 +42,7 @@ This is achieved using a count variable and the pre-defined function 'triangleco
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP6/documentation/2%20triangle%20count.JPG?raw=true)
 
-The following snippet shos the output of triangle count considering each node in the graph.
+The following snippet shows the output of triangle count considering each node in the graph.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP6/documentation/output%202%20triangle%20count.JPG?raw=true)
 
