@@ -83,6 +83,25 @@ The following snippet shows the output of the linear regression
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/linearregop3.PNG?raw=true)
 
+Logistic Regression - Here, the dependent variable would be binary. This explains the relation between the dependent variable which is binary and the independent variable.
+
+The following snippet shows the code for logistic regression
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/logistic1.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/logistic2.PNG?raw=true)
+
+The following snippet shows the output for logistic regression
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/logisticop.PNG?raw=true)
+
+## REFERENCES:
+
+* https://www.statisticssolutions.com/what-is-logistic-regression/
+
+* https://machinelearningmastery.com/naive-bayes-classifier-scratch-python/
+
+
 
 
 
