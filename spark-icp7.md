@@ -12,11 +12,11 @@
 
 3. To perform linear Regression and Logistic Regression on the given dataset.
 
-TOOLS USED: 
+## TOOLS USED: 
 
 To proceed with this icp, tools used are Pycharm (Pyspark).
 
-QUESTION 1 approach:
+## QUESTION 1 approach:
 
 a) Naive Bayes algorithm-
 
@@ -31,3 +31,19 @@ The following snippet shows the code for the naive bayes algorithm.
 The following snippet shows the output of the naive bayesz classifier.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/naiveop.PNG?raw=true)
+
+b) Decision tree algorithm-
+
+In this algorithm, it follows a tree structure. Initially, the dataset that is considered is the root node. Then comes the next level, the leaf node which consists of class labels with predicted class value.
+
+The following snippet shows the code for the decision tree algorithm
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/decision1.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/decision2.PNG?raw=true)
+
+The following snippet shows the output of the decision tree algorithm
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/decisionop.PNG?raw=true)  
+
+
