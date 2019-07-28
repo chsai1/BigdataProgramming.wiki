@@ -28,7 +28,7 @@ The following snippet shows the code for the naive bayes algorithm.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/naive2.PNG?raw=true)
 
-The following snippet shows the output of the naive bayesz classifier.
+The following snippet shows the output of the naive bayes classifier.
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/naiveop.PNG?raw=true)
 
@@ -45,5 +45,44 @@ The following snippet shows the code for the decision tree algorithm
 The following snippet shows the output of the decision tree algorithm
 
 ![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/decisionop.PNG?raw=true)  
+
+## QUESTION 2 approach:
+
+K-Means Clustering - In this method, it works with the centroids which acts as the starting point of the cluster. Then happens the optimization of the position of the centroid.
+
+The following is the dataset used for solving this.
+
+https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008
+
+
+The following snippet shows the code for the k-means clustering.
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/kmeans1.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/kmeans2.PNG?raw=true)
+
+The following snippet shows the output of k-means clustering
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/kmenasop.PNG?raw=true)
+
+## QUESTION 3 approach:
+
+Linear Regression - Here, the dataset is fed as the input and the assumption here is that the vector and the dependant variables are linear.
+
+The following snippet shows the code for the linear regression
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/linear1.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/linear2.PNG?raw=true)
+
+The following snippet shows the output of the linear regression
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/linearregop1.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/linearregop2.PNG?raw=true)
+
+![](https://github.com/saidivyachennupati/BigdataProgramming/blob/master/Spark/ICP7/documentation/linearregop3.PNG?raw=true)
+
+
 
 
